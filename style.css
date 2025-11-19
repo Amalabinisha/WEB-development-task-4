@@ -1,0 +1,68 @@
+/* Base desktop styles */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header, footer {
+  background: #364F6B;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.container {
+  width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.08);
+  border-radius: 8px;
+}
+
+.container img {
+  width: 600px;
+  display: block;
+  margin: 0 auto 15px auto;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 1rem;
+  border: none;
+  background: #3FC1C9;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Responsive styles for mobile */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    margin: 10px auto;
+    padding: 10px;
+  }
+  .container img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+  body {
+    font-size: 1rem;
+    padding: 0 2vw;
+  }
+  header, footer {
+    padding: 10px 0;
+    font-size: 1rem;
+  }
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    margin-top: 8px;
+  }
+}
